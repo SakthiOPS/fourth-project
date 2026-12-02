@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AuraMart | Global Shopping Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container" id="loginContainer">
+        <h1>AuraMart</h1>
+        <h2>PREMIUM E-COMMERCE PORTAL</h2>
+        <hr class="line">
+        <form id="loginForm">
+            <div class="form-group">
+                <label>USER ID</label>
+                <input type="text" id="username" required>
+            </div>
+            <div class="form-group">
+                <label>PASSWORD</label>
+                <input type="password" id="password" required>
+            </div>
+            <button type="submit" class="btn-submit">LOGIN</button>
+        </form>
+    </div>
+
+    <div class="dashboard-container id-hidden" id="dashboardSection">
+        <h1>AuraMart CAMPUS</h1>
+        <div class="box-navigation">
+            <button class="nav-box" onclick="showTab('fashionDetails')">
+                <h3>FASHION👗</h3>
+            </button>
+            <button class="nav-box" onclick="showTab('soapDetails')">
+                <h3>ORGANIC SOAPS🧼</h3>
+            </button>
+            <button class="nav-box" onclick="showTab('homeAppliances')">
+                <h3>APPLIANCES🏠</h3>
+            </button>
+            <button class="nav-box" onclick="showTab('electronics')">
+                <h3>ELECTRONICS📱</h3>
+            </button>
+            <button class="nav-box" onclick="showTab('fancyItems')">
+                <h3>ACCESSORIES💍</h3>
+            </button>
+            <button class="nav-box" onclick="showTab('watchCollection')">
+                <h3>WATCHES⌚</h3>
+            </button>
+        </div>
+
+        <div class="content-display-box">
+            <div id="fashionDetails" class="tab-content active-tab">
+                <h3>👗 FASHION & APPAREL</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>S.No</th>
+                            <th>Product Name</th>
+                            <th>Type</th>
+                            <th>Price</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Classic Shirt</td>
+                            <td>Formal</td>
+                            <td>1200</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Classic Shirt', 1200)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Denim Jeans</td>
+                            <td>Casual</td>
+                            <td>1800</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Denim Jeans', 1800)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Silk Saree</td>
+                            <td>Traditional</td>
+                            <td>3500</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Silk Saree', 3500)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Winter Jacket</td>
+                            <td>Warm</td>
+                            <td>2500</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Winter Jacket', 2500)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>Cotton Kurti</td>
+                            <td>Daily</td>
+                            <td>900</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Cotton Kurti', 900)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>Party Gown</td>
+                            <td>Event</td>
+                            <td>4500</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Party Gown', 4500)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>7</td>
+                            <td>Sports T-Shirt</td>
+                            <td>Active</td>
+                            <td>600</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Sports T-Shirt', 600)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>8</td>
+                            <td>Formal Trouser</td>
+                            <td>Office</td>
+                            <td>1400</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Formal Trouser', 1400)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>9</td>
+                            <td>Graphic Hoodie</td>
+                            <td>Winter</td>
+                            <td>1600</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Graphic Hoodie', 1600)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>10</td>
+                            <td>Silk Scarf</td>
+                            <td>Accessory</td>
+                            <td>500</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Silk Scarf', 500)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>11</td>
+                            <td>Leather Belt</td>
+                            <td>Formal</td>
+                            <td>700</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Leather Belt', 700)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>12</td>
+                            <td>Casual Blazer</td>
+                            <td>Style</td>
+                            <td>2800</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Casual Blazer', 2800)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>13</td>
+                            <td>Summer Hat</td>
+                            <td>Vacation</td>
+                            <td>400</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Summer Hat', 400)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>14</td>
+                            <td>Woolen Cap</td>
+                            <td>Winter</td>
+                            <td>300</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Woolen Cap', 300)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>15</td>
+                            <td>Formal Tie</td>
+                            <td>Accessory</td>
+                            <td>450</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Formal Tie', 450)">Buy Now</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div id="soapDetails" class="tab-content">
+                <h3>🧼 ORGANIC SOAPS</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>S.No</th>
+                            <th>Product Name</th>
+                            <th>Type</th>
+                            <th>Price</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Lavender Bliss</td>
+                            <td>Organic</td>
+                            <td>150</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Lavender Bliss', 150)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Rose Petal</td>
+                            <td>Floral</td>
+                            <td>160</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Rose Petal', 160)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Charcoal Detox</td>
+                            <td>Skincare</td>
+                            <td>200</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Charcoal Detox', 200)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Honey Almond</td>
+                            <td>Moisturizer</td>
+                            <td>180</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Honey Almond', 180)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>Sandalwood Pure</td>
+                            <td>Aromatic</td>
+                            <td>220</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Sandalwood Pure', 220)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>Aloe Vera Fresh</td>
+                            <td>Healing</td>
+                            <td>140</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Aloe Vera Fresh', 140)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>7</td>
+                            <td>Neem Anti-Bacterial</td>
+                            <td>Protection</td>
+                            <td>130</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Neem Anti-Bacterial', 130)">Buy
+                                    Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>8</td>
+                            <td>Lemon Zest</td>
+                            <td>Refreshing</td>
+                            <td>120</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Lemon Zest', 120)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>9</td>
+                            <td>Goat Milk</td>
+                            <td>Creamy</td>
+                            <td>250</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Goat Milk', 250)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>10</td>
+                            <td>Turmeric Glow</td>
+                            <td>Ayurvedic</td>
+                            <td>170</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Turmeric Glow', 170)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>11</td>
+                            <td>Coconut Oil Soap</td>
+                            <td>Nourishing</td>
+                            <td>150</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Coconut Oil Soap', 150)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>12</td>
+                            <td>Coffee Scrub</td>
+                            <td>Exfoliating</td>
+                            <td>280</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Coffee Scrub', 280)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>13</td>
+                            <td>Green Tea Soap</td>
+                            <td>Antioxidant</td>
+                            <td>190</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Green Tea Soap', 190)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>14</td>
+                            <td>Vanilla Bean</td>
+                            <td>Sweet</td>
+                            <td>210</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Vanilla Bean', 210)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>15</td>
+                            <td>Floral Musk</td>
+                            <td>Perfumed</td>
+                            <td>230</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Floral Musk', 230)">Buy Now</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div id="homeAppliances" class="tab-content">
+                <h3>🏠 HOME APPLIANCES</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>S.No</th>
+                            <th>Device</th>
+                            <th>Brand</th>
+                            <th>Price</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Washing Machine</td>
+                            <td>Samsung</td>
+                            <td>25000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Washing Machine', 25000)">Buy
+                                    Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Microwave Oven</td>
+                            <td>LG</td>
+                            <td>12000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Microwave Oven', 12000)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Air Cooler</td>
+                            <td>Bajaj</td>
+                            <td>8000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Air Cooler', 8000)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Water Purifier</td>
+                            <td>Kent</td>
+                            <td>15000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Water Purifier', 15000)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>Vacuum Cleaner</td>
+                            <td>Eureka</td>
+                            <td>9000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Vacuum Cleaner', 9000)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>Induction Stove</td>
+                            <td>Prestige</td>
+                            <td>3000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Induction Stove', 3000)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>7</td>
+                            <td>Ceiling Fan</td>
+                            <td>Crompton</td>
+                            <td>2500</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Ceiling Fan', 2500)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>8</td>
+                            <td>Iron Box</td>
+                            <td>Philips</td>
+                            <td>1500</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Iron Box', 1500)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>9</td>
+                            <td>Mixer Grinder</td>
+                            <td>Preethi</td>
+                            <td>4500</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Mixer Grinder', 4500)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>10</td>
+                            <td>Rice Cooker</td>
+                            <td>Panasonic</td>
+                            <td>3500</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Rice Cooker', 3500)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>11</td>
+                            <td>Toaster</td>
+                            <td>Morphy</td>
+                            <td>2000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Toaster', 2000)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>12</td>
+                            <td>Electric Kettle</td>
+                            <td>Havells</td>
+                            <td>1800</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Electric Kettle', 1800)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>13</td>
+                            <td>Air Purifier</td>
+                            <td>Honeywell</td>
+                            <td>18000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Air Purifier', 18000)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>14</td>
+                            <td>Dishwasher</td>
+                            <td>Bosch</td>
+                            <td>35000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Dishwasher', 35000)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>15</td>
+                            <td>Hand Blender</td>
+                            <td>Bajaj</td>
+                            <td>1200</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Hand Blender', 1200)">Buy Now</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div id="electronics" class="tab-content">
+                <h3>📱 ELECTRONICS</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>S.No</th>
+                            <th>Device</th>
+                            <th>Model</th>
+                            <th>Price</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>iPhone 15</td>
+                            <td>Apple</td>
+                            <td>75000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('iPhone 15', 75000)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Galaxy S23</td>
+                            <td>Samsung</td>
+                            <td>65000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Galaxy S23', 65000)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Redmi Note 12</td>
+                            <td>Xiaomi</td>
+                            <td>15000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Redmi Note 12', 15000)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>OnePlus 11</td>
+                            <td>OnePlus</td>
+                            <td>55000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('OnePlus 11', 55000)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>Pixel 7</td>
+                            <td>Google</td>
+                            <td>45000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Pixel 7', 45000)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>Tablet Pro</td>
+                            <td>Apple</td>
+                            <td>85000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Tablet Pro', 85000)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>7</td>
+                            <td>Laptop Air</td>
+                            <td>MacBook</td>
+                            <td>95000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Laptop Air', 95000)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>8</td>
+                            <td>Smart Watch</td>
+                            <td>Noise</td>
+                            <td>3000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Smart Watch', 3000)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>9</td>
+                            <td>Bluetooth Speaker</td>
+                            <td>JBL</td>
+                            <td>4000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Bluetooth Speaker', 4000)">Buy
+                                    Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>10</td>
+                            <td>Headphones</td>
+                            <td>Sony</td>
+                            <td>12000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Headphones', 12000)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>11</td>
+                            <td>Power Bank</td>
+                            <td>Mi</td>
+                            <td>1500</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Power Bank', 1500)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>12</td>
+                            <td>Camera</td>
+                            <td>Canon</td>
+                            <td>40000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Camera', 40000)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>13</td>
+                            <td>Gaming Mouse</td>
+                            <td>Logitech</td>
+                            <td>2500</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Gaming Mouse', 2500)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>14</td>
+                            <td>Keyboard</td>
+                            <td>Razer</td>
+                            <td>3500</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Keyboard', 3500)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>15</td>
+                            <td>Monitor</td>
+                            <td>Dell</td>
+                            <td>15000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Monitor', 15000)">Buy Now</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div id="fancyItems" class="tab-content">
+                <h3>💍 ACCESSORIES</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>S.No</th>
+                            <th>Item</th>
+                            <th>Material</th>
+                            <th>Price</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Gold Chain</td>
+                            <td>22K Gold</td>
+                            <td>25000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Gold Chain', 25000)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Silver Anklet</td>
+                            <td>Pure Silver</td>
+                            <td>1500</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Silver Anklet', 1500)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Pearl Necklace</td>
+                            <td>Pearl</td>
+                            <td>3000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Pearl Necklace', 3000)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Diamond Ring</td>
+                            <td>Real Diamond</td>
+                            <td>45000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Diamond Ring', 45000)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>Hand Bag</td>
+                            <td>Leather</td>
+                            <td>2000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Hand Bag', 2000)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>Sunglasses</td>
+                            <td>Ray-Ban</td>
+                            <td>5000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Sunglasses', 5000)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>7</td>
+                            <td>Wallet</td>
+                            <td>Leather</td>
+                            <td>1200</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Wallet', 1200)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>8</td>
+                            <td>Hair Clip</td>
+                            <td>Steel</td>
+                            <td>200</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Hair Clip', 200)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>9</td>
+                            <td>Keychain</td>
+                            <td>Metal</td>
+                            <td>150</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Keychain', 150)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>10</td>
+                            <td>Silk Tie</td>
+                            <td>Fabric</td>
+                            <td>800</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Silk Tie', 800)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>11</td>
+                            <td>Gloves</td>
+                            <td>Woolen</td>
+                            <td>500</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Gloves', 500)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>12</td>
+                            <td>Brooch</td>
+                            <td>Crystal</td>
+                            <td>600</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Brooch', 600)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>13</td>
+                            <td>Bracelet</td>
+                            <td>Platinum</td>
+                            <td>12000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Bracelet', 12000)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>14</td>
+                            <td>Earrings Set</td>
+                            <td>Gold Plated</td>
+                            <td>1500</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Earrings Set', 1500)">Buy Now</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>15</td>
+                            <td>Belt</td>
+                            <td>Leather</td>
+                            <td>1000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Belt', 1000)">Buy Now</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div id="watchCollection" class="tab-content">
+                <h3>⌚ PREMIUM WATCHES</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>S.No</th>
+                            <th>Brand</th>
+                            <th>Model</th>
+                            <th>Price</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Rolex</td>
+                            <td>Submariner</td>
+                            <td>800000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Rolex', 800000)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Casio</td>
+                            <td>G-Shock</td>
+                            <td>5000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Casio', 5000)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Titan</td>
+                            <td>Edge</td>
+                            <td>8000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Titan', 8000)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Fastrack</td>
+                            <td>Sports</td>
+                            <td>2500</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Fastrack', 2500)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>Fossil</td>
+                            <td>Leather</td>
+                            <td>9000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Fossil', 9000)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>Seiko</td>
+                            <td>Automatic</td>
+                            <td>20000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Seiko', 20000)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>7</td>
+                            <td>Citizen</td>
+                            <td>Eco-Drive</td>
+                            <td>15000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Citizen', 15000)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>8</td>
+                            <td>Timex</td>
+                            <td>Classic</td>
+                            <td>3000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Timex', 3000)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>9</td>
+                            <td>Tissot</td>
+                            <td>Luxury</td>
+                            <td>35000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Tissot', 35000)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>10</td>
+                            <td>Omega</td>
+                            <td>Speedmaster</td>
+                            <td>450000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Omega', 450000)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>11</td>
+                            <td>Garmin</td>
+                            <td>Fitness</td>
+                            <td>25000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Garmin', 25000)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>12</td>
+                            <td>Diesel</td>
+                            <td>Big Dial</td>
+                            <td>12000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Diesel', 12000)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>13</td>
+                            <td>Armani</td>
+                            <td>Exchange</td>
+                            <td>10000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Armani', 10000)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>14</td>
+                            <td>Mi Band</td>
+                            <td>Smart</td>
+                            <td>2000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Mi Band', 2000)">Buy Now</button></td>
+                        </tr>
+                        <tr>
+                            <td>15</td>
+                            <td>Apple Watch</td>
+                            <td>Ultra</td>
+                            <td>80000</td>
+                            <td><button class="buy-btn" onclick="showCheckout('Apple Watch', 80000)">Buy Now</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div id="checkoutForm" class="tab-content" style="display:none;">
+        <h4>📝 Order Purchase Form</h4>
+        <form class="admission-form" id="orderForm">
+            <input type="text" placeholder="Full Name" required>
+            <input type="number" placeholder="Quantity" required>
+            <input type="number" id="payAmount" placeholder="Enter Amount to Pay" required>
+            <select>
+                <option>Male</option>
+                <option>Female</option>
+            </select>
+            <input type="text" placeholder="Shipping Address" required>
+            <input type="tel" placeholder="Contact Number" required>
+            <button type="submit" class="btn-submit">Confirm Order</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
